@@ -1,8 +1,12 @@
 # MemoReMember Android 업데이트
 
-**0.34 · 2026-11-26** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.34.apk)
+**0.35 · 2026-11-30** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.35.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.35에서 달라진 점
+
+- 지점 링크가 없는 장소는 «시·구 + 동 + 상호명»으로 네이버 지도를 검색해, 같은 이름의 다른 지점 대신 선택한 지점을 먼저 찾습니다.
 
 ## 0.34에서 달라진 점
 
