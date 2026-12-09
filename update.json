@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 36,
-  "versionName": "0.36",
+  "versionCode": 37,
+  "versionName": "0.37",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.36.apk",
-  "bytes": 38763078,
-  "sha256": "7c966dd94ea9c34a36b3c7e80b837d05228143079d944908c2f54086bf4ead0a",
-  "notes": "여행 상세의 삭제 아이콘과 길게 누르기 메뉴로 여행을 휴지통에 옮기고 설정의 휴지통에서 되살릴 수 있습니다. 여행 목록에서 Year·Month·전체 기간을 고를 수 있고, 달력 머리 부분을 새로 그렸습니다. 여행에서 «사진 자동 가져오기»를 시작하면 종료할 때까지 카메라로 찍은 사진을 가져오며, 홈 화면 위젯으로도 시작·종료할 수 있습니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.37.apk",
+  "bytes": 38773262,
+  "sha256": "157f8287ee01e219c01fcbc3de163ff508d47ddcffe8045690bf5bbdc77bf0ae",
+  "notes": "여행 목록의 전체·기록·계획을 한 개의 바로 바꾸고 Year·Month를 넓혔습니다. 방문지 자동 분류 반경을 500m로 넓혔고, 확인 대기 사진을 가까운 곳끼리 묶어 방문지 등록과 함께 한 번에 넣을 수 있습니다. 위젯은 아이콘과 함께 시작·여행 중·종료·앱 열기로 표시합니다."
 }

@@ -1,8 +1,15 @@
 # MemoReMember Android 업데이트
 
-**0.36 · 2026-12-09** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.36.apk)
+**0.37 · 2026-12-09** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.37.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.37에서 달라진 점
+
+- 여행 목록의 전체 · 기록 · 계획을 색 단추가 미끄러지는 한 개의 바로 바꾸고, Year · Month 를 넓혔습니다. 전체 기간은 아이콘 하나입니다.
+- 방문지 자동 분류 반경을 300m 에서 500m 로 넓혔습니다. 기존 여행의 사진 분류도 이 기준으로 다시 계산됩니다.
+- 확인 대기 사진을 같은 날 가까운 곳끼리 묶어 보여 줍니다. 묶음을 방문지로 등록하면 그 사진이 한꺼번에 그 방문지로 들어갑니다.
+- 위젯에 아이콘을 넣고 시작 · 여행 중 · 종료 · 앱 열기로 표시합니다.
 
 ## 0.36에서 달라진 점
 
