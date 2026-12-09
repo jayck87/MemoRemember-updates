@@ -1,8 +1,14 @@
 # MemoReMember Android 업데이트
 
-**0.38 · 2026-12-09** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.38.apk)
+**0.39 · 2026-12-09** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.39.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.39에서 달라진 점
+
+- 여행 상세에 «가족 클라우드»가 생겼습니다. «클라우드에 올리기»를 누르면 그 여행의 사진을 원본으로 네이버 MYBOX에 올립니다. Wi-Fi가 아니면 먼저 안내하고, 멈춘 뒤 다시 누르면 남은 사진만 올립니다.
+- 사용하려면 서버(Cloudflare Worker)를 최신 코드로 다시 배포하고 MYBOX 토큰을 설정해야 합니다. 설정 전에는 올리기를 눌러도 안내만 나옵니다.
+- 다른 가족이 올린 사진 보기와 삭제 공유는 다음 판에서 추가합니다.
 
 ## 0.38에서 달라진 점
 

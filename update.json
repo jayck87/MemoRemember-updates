@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 38,
-  "versionName": "0.38",
+  "versionCode": 39,
+  "versionName": "0.39",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.38.apk",
-  "bytes": 38776734,
-  "sha256": "76b043b781c2057be267ed55a6d4d4ae3f098e90814c51050a5d1db8003b6eb7",
-  "notes": "앱 아이콘이 생겼습니다. 표지의 여행 사진과 아이 그림이 줄에 걸린 모양입니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.39.apk",
+  "bytes": 38793250,
+  "sha256": "21a9adc49422e192b22d056f1e3bf3d870c3c0968b164b7b6a146568574b4e21",
+  "notes": "여행 사진을 가족 클라우드(네이버 MYBOX)에 원본으로 올릴 수 있습니다. 여행 상세의 «가족 클라우드»에서 올리고, 서버에 MYBOX 연결을 먼저 설정해야 합니다."
 }
