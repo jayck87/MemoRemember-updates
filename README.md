@@ -1,8 +1,12 @@
 # MemoReMember Android 업데이트
 
-**0.37 · 2026-12-09** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.37.apk)
+**0.38 · 2026-12-09** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.38.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.38에서 달라진 점
+
+- 앱 아이콘이 생겼습니다. 표지의 여행 사진과 아이 그림이 줄에 걸린 모양입니다.
 
 ## 0.37에서 달라진 점
 
