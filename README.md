@@ -1,8 +1,15 @@
 # MemoReMember Android 업데이트
 
-**0.41 · 2026-12-09** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.41.apk)
+**0.42 · 2026-12-09** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.42.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.42에서 달라진 점
+
+- 아이 작품 보관함도 가족 클라우드에 모읍니다. 작품 화면 위의 구름 단추를 누르면 이 휴대폰의 작품을 올리고 다른 가족이 올린 작품을 받습니다.
+- 클라우드에는 «05세 (2025년)»처럼 나이별 폴더로 정리됩니다. 나이는 작품 연도에서 아이의 출생년도를 뺀 값입니다. 출생년도를 바꾸면 폴더의 나이도 고쳐지고, 작품 연도를 바꾸면 그 폴더로 옮겨집니다.
+- 같은 작품은 한 번만 올라갑니다.
+- 서버(Cloudflare Worker)를 최신 코드로 다시 배포해야 합니다.
 
 ## 0.41에서 달라진 점
 
