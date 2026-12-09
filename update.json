@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 39,
-  "versionName": "0.39",
+  "versionCode": 40,
+  "versionName": "0.40",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.39.apk",
-  "bytes": 38793250,
-  "sha256": "21a9adc49422e192b22d056f1e3bf3d870c3c0968b164b7b6a146568574b4e21",
-  "notes": "여행 사진을 가족 클라우드(네이버 MYBOX)에 원본으로 올릴 수 있습니다. 여행 상세의 «가족 클라우드»에서 올리고, 서버에 MYBOX 연결을 먼저 설정해야 합니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.40.apk",
+  "bytes": 38820866,
+  "sha256": "4e9d783a18d83d7127aa25572d486a0628b6ec89d11bd2c2aca3a9af8cca5896",
+  "notes": "가족 클라우드에서 여행 기록을 올리고 받을 수 있습니다. 다른 가족이 올린 여행과 사진이 보이고, 같은 사진은 한 번만 올라갑니다. 서버를 최신 코드로 다시 배포해야 합니다."
 }
