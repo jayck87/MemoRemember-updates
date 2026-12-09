@@ -1,8 +1,17 @@
 # MemoReMember Android 업데이트
 
-**0.43 · 2026-12-10** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.43.apk)
+**0.44 · 2026-12-10** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.44.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.44에서 달라진 점
+
+- 앱을 시작할 때 가족 클라우드와 자동으로 맞춥니다. 바뀐 여행만 받아 오고, 이 휴대폰에서 고친 기록은 올립니다. 맞출 것이 없으면 아무 말도 하지 않습니다.
+- 사진은 Wi-Fi이고 MYBOX에 1GB 넘게 남아 있을 때만 자동으로 올립니다. 그 밖에는 여행 화면의 «올리기»로 올립니다.
+- 같은 여행을 두 휴대폰에서 고쳤으면 자동으로 덮어쓰지 않고 알려 줍니다.
+- 설정의 «가족 클라우드 지금 맞추기»로 직접 맞출 수 있습니다.
+- 작품 보관함도 열 때 Wi-Fi이면 스스로 맞춥니다.
+- 이 판을 처음 켜면 이 휴대폰의 모든 여행 기록이 올라가고, Wi-Fi라면 사진도 올라가기 시작합니다.
 
 ## 0.43에서 달라진 점
 
