@@ -1,8 +1,12 @@
 # MemoReMember Android 업데이트
 
-**0.40 · 2026-12-09** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.40.apk)
+**0.41 · 2026-12-09** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.41.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.41에서 달라진 점
+
+- 지도 화면의 여행 목록 상자에 위치가 없는 여행도 보입니다. 방문지를 아직 등록하지 않았거나 방문지에 지도 위치가 없는 여행은 지도를 어디로 옮기든 상자에 나옵니다. Year · Month 선택은 그대로 적용됩니다.
 
 ## 0.40에서 달라진 점
 
