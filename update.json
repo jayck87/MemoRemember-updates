@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 35,
-  "versionName": "0.35",
+  "versionCode": 36,
+  "versionName": "0.36",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.35.apk",
-  "bytes": 38726998,
-  "sha256": "d06cabeef4ed8d5cc24c0c19aaa65b2ee9f46c2d505c7aff889730b444ede57c",
-  "notes": "지점 링크가 없는 장소는 «시·구 + 동 + 상호명»으로 네이버 지도를 검색해, 같은 이름의 다른 지점 대신 선택한 지점을 먼저 찾습니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.36.apk",
+  "bytes": 38763078,
+  "sha256": "7c966dd94ea9c34a36b3c7e80b837d05228143079d944908c2f54086bf4ead0a",
+  "notes": "여행 상세의 삭제 아이콘과 길게 누르기 메뉴로 여행을 휴지통에 옮기고 설정의 휴지통에서 되살릴 수 있습니다. 여행 목록에서 Year·Month·전체 기간을 고를 수 있고, 달력 머리 부분을 새로 그렸습니다. 여행에서 «사진 자동 가져오기»를 시작하면 종료할 때까지 카메라로 찍은 사진을 가져오며, 홈 화면 위젯으로도 시작·종료할 수 있습니다."
 }
