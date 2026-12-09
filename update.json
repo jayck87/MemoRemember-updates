@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 42,
-  "versionName": "0.42",
+  "versionCode": 43,
+  "versionName": "0.43",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.42.apk",
-  "bytes": 38836630,
-  "sha256": "1af94bf332618cea4fbbf10414f73dbdba192b03df8fb3d9e600e975d4dfcd97",
-  "notes": "아이 작품 보관함도 가족 클라우드에 올리고 받을 수 있습니다. 작품 화면 위의 구름 단추를 누르면 나이별 폴더로 정리됩니다. 서버를 최신 코드로 다시 배포해야 합니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.43.apk",
+  "bytes": 38844154,
+  "sha256": "9a8f34e565515240c3cba866e9c0949d342532ffbd2b52219569962b0fcfb665",
+  "notes": "가족 초대로 휴대폰을 연결할 수 있습니다(설정 → 가족 연결). 설정 화면을 정리하고, 여행 상세 화면을 사진 · 추가 · 자동 가져오기 · 클라우드 · 방문 기록 순서로 다시 구성했습니다."
 }
