@@ -1,8 +1,16 @@
 # MemoReMember Android 업데이트
 
-**0.45 · 2026-12-10** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.45.apk)
+**0.46 · 2026-12-11** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.46.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.46에서 달라진 점
+
+- 첫 화면이 새 그림으로 바뀌었습니다. 가로 줄에 집게로 걸린 여행 사진 두 장과 탁자 위의 그림책입니다. 큰 영문 글자는 없앴습니다.
+- 위쪽 사진을 누르면 여행 기록이, 아래 책을 누르면 아이 작품 보관함이 열립니다. 설정 단추는 오른쪽 위 그대로입니다.
+- 앱을 시작할 때뿐 아니라 다른 앱에서 돌아올 때마다 가족 클라우드와 맞춥니다.
+- 위젯에 오늘 계획과 다가오는 여행(D-n)이 보이고, 새로 고침 단추가 생겼습니다.
+- 가족 초대 주소를 눌렀을 때 뜨는 안내 페이지를 보완했습니다. 서버(Cloudflare Worker)를 최신 코드로 다시 배포해야 적용됩니다.
 
 ## 0.45에서 달라진 점
 

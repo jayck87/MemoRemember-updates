@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 45,
-  "versionName": "0.45",
+  "versionCode": 46,
+  "versionName": "0.46",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.45.apk",
-  "bytes": 38858254,
-  "sha256": "fed5608d25a03c6fbbec765d412a8fc4be82fa3d91c3c249512b1dfaf48869cc",
-  "notes": "여행 삭제가 가족과 함께 반영됩니다. 한 휴대폰에서 휴지통으로 옮긴 공유 여행은 가족 클라우드와 다른 가족의 앱에서도 휴지통으로 가고, 되살리면 함께 돌아옵니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.46.apk",
+  "bytes": 38880246,
+  "sha256": "d3076f0df0e3ebc60bf32fdf7ed9ad9ba806d59226c3ae6ee1faea6407cc7f09",
+  "notes": "첫 화면이 새 그림으로 바뀌었습니다. 위쪽 사진을 누르면 여행 기록, 아래 책을 누르면 아이 작품 보관함이 열립니다. 앱으로 돌아올 때마다 가족 클라우드와 맞추고, 위젯에 오늘 계획과 다가오는 여행이 보입니다."
 }
