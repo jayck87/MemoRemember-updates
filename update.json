@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 46,
-  "versionName": "0.46",
+  "versionCode": 47,
+  "versionName": "0.47",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.46.apk",
-  "bytes": 38880246,
-  "sha256": "d3076f0df0e3ebc60bf32fdf7ed9ad9ba806d59226c3ae6ee1faea6407cc7f09",
-  "notes": "첫 화면이 새 그림으로 바뀌었습니다. 위쪽 사진을 누르면 여행 기록, 아래 책을 누르면 아이 작품 보관함이 열립니다. 앱으로 돌아올 때마다 가족 클라우드와 맞추고, 위젯에 오늘 계획과 다가오는 여행이 보입니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.47.apk",
+  "bytes": 38986826,
+  "sha256": "96cc32aad7eea9abf9ddce76f70b5615673d0bb69668112fe5468807399f12ce",
+  "notes": "일상 사진과 동영상을 날짜별로 모으는 «추억 저장소»가 생겼습니다. 첫 화면의 오른쪽 사진을 누르면 열리고, 좋아요와 메모를 남길 수 있습니다. 여행과 아이 작품에 동영상을 넣을 수 있고, 아이 작품 사진은 회전 · 자르기 · 밝기로 보정할 수 있습니다."
 }
