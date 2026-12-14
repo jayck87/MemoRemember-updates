@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 52,
-  "versionName": "0.52",
+  "versionCode": 53,
+  "versionName": "0.53",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.52.apk",
-  "bytes": 39140438,
-  "sha256": "bf67726e343c3499bd07e8c22dfbd51c348ea1f5e57bc10bbbdded8227a9f615",
-  "notes": "앱을 켤 때 «양쪽에서 고친 여행» 알림 대신 여행 카드에 «함께 고침» 표시가 붙고, 여행 화면에서 올리기 · 받기를 고릅니다. 방문지 길게 누르기 메뉴, 사진이 옆으로 밀려나는 넘김, 아이콘 보정 화면(채도 · 색온도 · 자동 보정), 첫 화면 전환 애니메이션, 지도 핀 날짜가 생겼습니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.53.apk",
+  "bytes": 39104794,
+  "sha256": "1418355ce92447cd05a5abe562d4983e820b6012aaacfe06f2c070fb322c74d4",
+  "notes": "첫 화면 오른쪽 «Everyday Moments» 사진이 발레 사진으로 바뀌었습니다."
 }
