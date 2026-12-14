@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 47,
-  "versionName": "0.47",
+  "versionCode": 48,
+  "versionName": "0.48",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.47.apk",
-  "bytes": 38986826,
-  "sha256": "96cc32aad7eea9abf9ddce76f70b5615673d0bb69668112fe5468807399f12ce",
-  "notes": "일상 사진과 동영상을 날짜별로 모으는 «추억 저장소»가 생겼습니다. 첫 화면의 오른쪽 사진을 누르면 열리고, 좋아요와 메모를 남길 수 있습니다. 여행과 아이 작품에 동영상을 넣을 수 있고, 아이 작품 사진은 회전 · 자르기 · 밝기로 보정할 수 있습니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.48.apk",
+  "bytes": 39011538,
+  "sha256": "248681aa76e69650021f28c49d166af683ff8301b7c9d937266132f2e89000cb",
+  "notes": "첫 화면의 영어 제목이 사진과 책 안에 적혔습니다. 추억 저장소의 좋아요 거르기는 하트 하나로 바뀌었고, 클라우드 결과는 구름 단추 아래에 잠깐 나타납니다. 여행에서 방문지를 누르면 제목 아래에 주소가 나오고, 누르면 복사됩니다."
 }

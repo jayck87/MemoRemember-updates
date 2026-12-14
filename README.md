@@ -1,8 +1,15 @@
 # MemoReMember Android 업데이트
 
-**0.47 · 2026-12-14** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.47.apk)
+**0.48 · 2026-12-14** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.48.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.48에서 달라진 점
+
+- 첫 화면의 영어 제목을 그림 안에 넣었습니다. «Our Journeys»와 «Everyday Moments»는 사진 아래 여백에 적혀 사진과 함께 흔들리고, «Little Artist»는 책 왼쪽 면 위에 있습니다.
+- 추억 저장소의 «좋아요만»이 하트 하나로 바뀌었습니다. 켜면 하트가 붉은색이 됩니다.
+- 추억 저장소에서 클라우드 맞추기 결과가 구름 단추 아래에 작은 알림으로 잠깐 나타났다 사라집니다.
+- 여행에서 방문지를 누르면 제목 아래에 상세 주소가 나오고, 누르면 복사됩니다.
 
 ## 0.47에서 달라진 점
 
