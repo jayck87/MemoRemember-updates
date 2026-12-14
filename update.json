@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 51,
-  "versionName": "0.51",
+  "versionCode": 52,
+  "versionName": "0.52",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.51.apk",
-  "bytes": 39121370,
-  "sha256": "a4757ab873abb4863cee36d14b38a2c42d5f6d6b56f81674b6fc0cc45135822c",
-  "notes": "여러 장 고르기는 체크와 테두리로 표시됩니다. 여행 사진을 누르면 좌우로 넘겨 보는 뷰어가 열리고, 다운로드 · 공유 · 빼기는 아이콘으로 바뀌었습니다. 방문지의 기록과 사진이 상자로 나뉘고, 앨범 주소를 카카오톡으로 보낼 때 제목이 두 번 보이지 않습니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.52.apk",
+  "bytes": 39140438,
+  "sha256": "bf67726e343c3499bd07e8c22dfbd51c348ea1f5e57bc10bbbdded8227a9f615",
+  "notes": "앱을 켤 때 «양쪽에서 고친 여행» 알림 대신 여행 카드에 «함께 고침» 표시가 붙고, 여행 화면에서 올리기 · 받기를 고릅니다. 방문지 길게 누르기 메뉴, 사진이 옆으로 밀려나는 넘김, 아이콘 보정 화면(채도 · 색온도 · 자동 보정), 첫 화면 전환 애니메이션, 지도 핀 날짜가 생겼습니다."
 }
