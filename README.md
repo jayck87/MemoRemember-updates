@@ -1,8 +1,17 @@
 # MemoReMember Android 업데이트
 
-**0.50 · 2026-12-14** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.50.apk)
+**0.51 · 2026-12-14** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.51.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.51에서 달라진 점
+
+- 여러 장을 고를 때 사진에 색을 덮지 않고, 왼쪽 위 동그라미의 체크와 테두리 색으로 표시합니다.
+- 여행 사진을 누르면 좌우로 넘겨 보는 뷰어가 열립니다. 다운로드 · 외부 공유 · 촬영 정보 · 빼기는 아래 아이콘입니다.
+- 사진을 여행에서 빼면 짧은 알림으로 한 번만 알립니다.
+- 방문지 화면의 기록과 사진이 각각 상자로 나뉩니다.
+- 작품 추가 창의 아이콘이 커졌습니다.
+- 앨범 주소를 보낼 때 주소만 보내, 카카오톡에서 제목이 두 번 보이지 않습니다.
 
 ## 0.50에서 달라진 점
 
