@@ -1,8 +1,15 @@
 # MemoReMember Android 업데이트
 
-**0.53 · 2026-12-14** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.53.apk)
+**0.54 · 2026-12-15** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.54.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.54에서 달라진 점
+
+- 여행 사진 · 추억 · 창작물을 넘겨 볼 때 아래에 작은 사진 줄이 보입니다. 누르면 그 사진으로 바로 갑니다.
+- 창작물 보정 화면을 «자르기 · 조정» 두 쪽으로 새로 꾸몄습니다. 자르기 비율(1:1 · 4:3 · 3:4), 눈금 다이얼, 누르고 있으면 원본 보기가 생겼습니다.
+- 여행 «전체 사진»에서 사진을 길게 누르면 여러 장 선택이 시작되고, 모두 선택 · 방문지 지정 아이콘이 제목 옆에 나옵니다.
+- «실제 방문 기록»을 «머물렀던 곳들»로 바꿨습니다.
 
 ## 0.53에서 달라진 점
 

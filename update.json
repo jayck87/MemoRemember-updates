@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 53,
-  "versionName": "0.53",
+  "versionCode": 54,
+  "versionName": "0.54",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.53.apk",
-  "bytes": 39104794,
-  "sha256": "1418355ce92447cd05a5abe562d4983e820b6012aaacfe06f2c070fb322c74d4",
-  "notes": "첫 화면 오른쪽 «Everyday Moments» 사진이 발레 사진으로 바뀌었습니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.54.apk",
+  "bytes": 39119482,
+  "sha256": "0dae735a76efbadfa6411aff2bc5b50cef2a8d319c243fd981e92e2e2c57d507",
+  "notes": "여러 장을 보는 뷰어 아래에 작은 사진 줄이 생겼습니다. 작품 보정 화면을 새로 꾸몄습니다."
 }
