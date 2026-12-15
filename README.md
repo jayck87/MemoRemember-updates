@@ -1,8 +1,12 @@
 # MemoReMember Android 업데이트
 
-**0.54 · 2026-12-15** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.54.apk)
+**0.55 · 2026-12-15** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.55.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.55에서 달라진 점
+
+- 여행 사진 · 추억 · 창작물을 빠르게 밀어 넘길 때 가끔 넘어가지 않던 문제를 고쳤습니다.
 
 ## 0.54에서 달라진 점
 
