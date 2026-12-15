@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 58,
-  "versionName": "0.58",
+  "versionCode": 59,
+  "versionName": "0.59",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.58.apk",
-  "bytes": 39146698,
-  "sha256": "ba53de04ed51f8409afff466175369b714c431eadc29bb8d6037e3fce826cd33",
-  "notes": "사진 정리 폴더 이름을 바꿨습니다. 여행은 «261214_제주», 작품은 «26년(5세)», 추억은 월별입니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.59.apk",
+  "bytes": 39148294,
+  "sha256": "9aa853cc7660fcf54be210444b84c11e1f8f2809674f7cf142dbea3f70a656f1",
+  "notes": "설정 화면을 새로 꾸몄습니다. 사진 정리 폴더는 폴더 탐색기로 고릅니다."
 }
