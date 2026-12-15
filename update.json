@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 57,
-  "versionName": "0.57",
+  "versionCode": 58,
+  "versionName": "0.58",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.57.apk",
-  "bytes": 39145490,
-  "sha256": "36b2181d8b21b3a0b6904fcb3dbf7102752354b8840345c4259adec6a4589e42",
-  "notes": "설정에서 «사진 정리»를 켜면 여행 · 작품 · 추억 사진을 지정한 폴더로 자동으로 옮깁니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.58.apk",
+  "bytes": 39146698,
+  "sha256": "ba53de04ed51f8409afff466175369b714c431eadc29bb8d6037e3fce826cd33",
+  "notes": "사진 정리 폴더 이름을 바꿨습니다. 여행은 «261214_제주», 작품은 «26년(5세)», 추억은 월별입니다."
 }

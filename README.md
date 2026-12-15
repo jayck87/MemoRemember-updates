@@ -1,8 +1,13 @@
 # MemoReMember Android 업데이트
 
-**0.57 · 2026-12-15** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.57.apk)
+**0.58 · 2026-12-15** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.58.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.58에서 달라진 점
+
+- 사진 정리 폴더 이름: 여행 «YYMMDD_제목»(예: 261214_제주), 작품 «26년(5세)», 추억은 월별 폴더. 이미 정리한 여행 사진은 새 이름 폴더로 한 번 옮깁니다.
+- 허락 줄이기: 사진 위치 정보를 허락하면 미디어 관리 화면이 바로 열립니다. 폴더는 직접 입력합니다.
 
 ## 0.57에서 달라진 점
 
