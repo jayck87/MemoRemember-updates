@@ -1,8 +1,15 @@
 # MemoReMember Android 업데이트
 
-**0.59 · 2026-12-15** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.59.apk)
+**0.60 · 2026-12-15** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.60.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.60에서 달라진 점
+
+- 새 여행을 만들 때 대화형과 수기형 중 먼저 고릅니다. 대화형은 단계별 카드로 묻습니다.
+- 사진 고르기: 길게 누른 채 끌면 여러 장을 한 번에 고릅니다.
+- 지난 여행에 사진을 넣을 때 휴대폰 사진도 정리 폴더로 옮길지 묻습니다.
+- 달력의 연·월은 바퀴로 고르고, 두 번째로 누른 날이 더 이르면 시작일이 됩니다.
 
 ## 0.59에서 달라진 점
 

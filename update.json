@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 59,
-  "versionName": "0.59",
+  "versionCode": 60,
+  "versionName": "0.60",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.59.apk",
-  "bytes": 39148294,
-  "sha256": "9aa853cc7660fcf54be210444b84c11e1f8f2809674f7cf142dbea3f70a656f1",
-  "notes": "설정 화면을 새로 꾸몄습니다. 사진 정리 폴더는 폴더 탐색기로 고릅니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.60.apk",
+  "bytes": 39169738,
+  "sha256": "6d513e00a787b035614d2495fb5e194c8796ca7153670c9cd43a7eec62718a5a",
+  "notes": "새 여행을 대화형·수기형으로 고르고, 사진은 길게 눌러 끌어 여러 장 고릅니다. 달력 연·월은 바퀴로 고릅니다."
 }
