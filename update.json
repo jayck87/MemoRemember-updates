@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 55,
-  "versionName": "0.55",
+  "versionCode": 56,
+  "versionName": "0.56",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.55.apk",
-  "bytes": 39119566,
-  "sha256": "61a46af99c78a22eb28730666b426742b29da9a030f21f7092ec57f2ad238be6",
-  "notes": "사진을 빠르게 넘길 때 가끔 넘어가지 않던 문제를 고쳤습니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.56.apk",
+  "bytes": 39124506,
+  "sha256": "2f748f3c4ff47edd315df1822afd294ab7d2096397a2e3ab412c242de69fc478",
+  "notes": "추억 · 작품 클라우드 맞추기가 바뀐 날짜 · 연도만 확인해 더 빨라졌습니다."
 }

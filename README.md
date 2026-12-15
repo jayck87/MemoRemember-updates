@@ -1,8 +1,12 @@
 # MemoReMember Android 업데이트
 
-**0.55 · 2026-12-15** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.55.apk)
+**0.56 · 2026-12-15** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.56.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.56에서 달라진 점
+
+- 추억 저장소와 창작물을 가족 클라우드와 맞출 때, 바뀐 날짜 · 연도만 확인해 더 빨라졌습니다. 일주일에 한 번과 맞추기 단추를 누를 때는 전부 확인합니다.
 
 ## 0.55에서 달라진 점
 
