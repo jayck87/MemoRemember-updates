@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 60,
-  "versionName": "0.60",
+  "versionCode": 61,
+  "versionName": "0.61",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.60.apk",
-  "bytes": 39169738,
-  "sha256": "6d513e00a787b035614d2495fb5e194c8796ca7153670c9cd43a7eec62718a5a",
-  "notes": "새 여행을 대화형·수기형으로 고르고, 사진은 길게 눌러 끌어 여러 장 고릅니다. 달력 연·월은 바퀴로 고릅니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.61.apk",
+  "bytes": 39197446,
+  "sha256": "68207bb30d29ac12fa20a770eefb0e7d7014fa33d5c102402fc7c545baea89ed",
+  "notes": "ChatGPT와 짠 여행 계획을 앱으로 받고, 장소 검색 결과를 지도와 번호 목록으로 봅니다. 대화형은 기록·계획을 먼저 묻습니다."
 }

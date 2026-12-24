@@ -1,8 +1,14 @@
 # MemoReMember Android 업데이트
 
-**0.60 · 2026-12-15** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.60.apk)
+**0.61 · 2026-12-24** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.61.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.61에서 달라진 점
+
+- ChatGPT와 짠 여행 계획을 앱으로 받습니다. 여행 목록의 AI 아이콘 → «받은 계획 확인»에서 장소를 맞춘 뒤 계획을 만듭니다.
+- 장소 검색 결과를 작은 지도(번호 핀)와 번호 카드로 보여 줍니다. 분류 · 주소 · 지번 · 거리를 함께 보고 «선택»으로 고릅니다.
+- 새 여행 → 대화형에서 «다녀온 여행 기록 / 앞으로의 여행 계획 / ChatGPT와 계획 짜기»를 먼저 묻습니다.
 
 ## 0.60에서 달라진 점
 
