@@ -1,8 +1,14 @@
 # MemoReMember Android 업데이트
 
-**0.62 · 2026-12-29** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.62.apk)
+**0.63 · 2026-12-29** · [최신 APK 다운로드](https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.63.apk)
 
 기존 여행갈피에서 첫 화면의 **설정 → 업데이트 확인**을 누르거나 위 APK를 받아 기존 앱 위에 설치하세요. Android 설치 승인이 필요합니다.
+
+## 0.63에서 달라진 점
+
+- 첫 화면의 카메라를 누르면 아이가 찍은 사진을 작품에 넣습니다. 파일 이름의 날짜로 월별 정리되고, 여행과 이으면 작품 화면에서 여행별 상자로, 여행 화면에서는 «아이 사진» 단추로 볼 수 있습니다.
+- 지도에는 여행마다 핀이 하나만 나옵니다. 여행 화면의 방문지 핀 단추를 켜면 그 방문지도 지도에 핀으로 나옵니다.
+- «기존 여행에 넣기»에서 날짜가 겹치는 여행이 맨 위에 나옵니다.
 
 ## 0.62에서 달라진 점
 

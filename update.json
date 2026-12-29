@@ -2,11 +2,11 @@
   "format": "travelgalpi-update",
   "schemaVersion": 1,
   "packageName": "kr.travelgalpi.probe",
-  "versionCode": 62,
-  "versionName": "0.62",
+  "versionCode": 63,
+  "versionName": "0.63",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.62.apk",
-  "bytes": 39204634,
-  "sha256": "506ca4ee2369239c0f4333ba004290571882e542f66e154cbd6da764c0f6bb24",
-  "notes": "여행에 넣지 않을 사진을 휴대폰 휴지통으로 삭제할 수 있습니다(되살리기 가능). 마이박스 사본도 휴지통으로 옮깁니다."
+  "apkUrl": "https://raw.githubusercontent.com/jayck87/MemoRemember-updates/main/TravelGalpi-0.63.apk",
+  "bytes": 39241902,
+  "sha256": "4eb2b87e7c2dd7eb60f0c96db4a62cf06de48c0a9951849360e1311edab644e0",
+  "notes": "아이가 찍은 사진을 작품에 넣고 여행과 이을 수 있습니다. 지도 핀은 여행당 하나, 방문지별로 더 켤 수 있습니다."
 }
